@@ -1,11 +1,13 @@
-# Yogeshwaran C · Infrastructure portfolio
+# Yogeshwaran C
 
-Open index.html in a browser. All styles, vector artwork, content and calculator logic are in this file. No build, tracking scripts or server dependencies.
+[Portfolio](https://yogeshwaranchandrasekaran03.github.io/) · [Résumé](Yogeshwaran-C-Resume.pdf)
 
-## GitHub Pages
+Six enterprise case studies, an interactive host capacity model and an overview of my InfraLens-Q prototype. The planner uses hypothetical inputs and constant demand across equally sized hosts.
 
-Place index.html at the root of the main branch of a personal repository. In Settings → Pages, select Deploy from a branch, main and /(root), then Save. Use the URL shown by Pages once the deployment succeeds. This works under a repository subpath or a username.github.io user site.
+## Development
 
-## Maintenance
+Serve the repository root with a local static web server. The site uses HTML, CSS and vanilla JavaScript. GitHub Pages publishes from the main branch.
 
-Update the career dates, availability, certifications and location when they change. Print / save CV uses the print stylesheet. The capacity calculator uses hypothetical inputs and a constant workload. Never commit customer exports, credentials or internal network details.
+## Credits
+
+Manrope is distributed under the SIL Open Font License in font-license.txt. GitHub and LinkedIn icons from [Font Awesome Free](https://fontawesome.com/) by Fonticons, Inc. are included as inline SVG with inherited colour under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
